@@ -35,9 +35,29 @@ h1 em,h2 em{font-style:normal;color:#a6a49c}
 .button-light:hover{background:#fff}
 .text-link,.underlined-link{font-size:13px;border-bottom:1px solid #77766f;padding-bottom:5px}
 .text-link span,.underlined-link span{margin-left:12px}
-.hero-art{position:relative;aspect-ratio:1/1;max-width:500px;width:100%;margin-inline:auto;overflow:hidden;background:radial-gradient(ellipse at 48% 47%,#3a3a38 0,#20201f 35%,#141414 72%);border:1px solid rgba(255,255,255,.08)}
-.hero-art:before,.hero-art:after{content:"";position:absolute;inset:12%;border:1px solid rgba(235,234,228,.12);border-radius:50%;transform:rotate(-24deg) scaleY(.38)}
-.hero-art:after{inset:21%;transform:rotate(34deg) scaleY(.43)}
+.hero-art {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  max-width: 500px;
+  width: 100%;
+  margin-inline: auto;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.08);
+  background: #161616;
+}
+
+.hero-art::before,
+.hero-art::after {
+  content: none;
+}
+
+.hero-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
 .art-orbit{position:absolute;left:50%;top:50%;width:78%;height:32%;border:1px solid rgba(238,237,231,.28);border-radius:50%;transform:translate(-50%,-50%) rotate(-42deg)}
 .orbit-two{width:94%;height:48%;transform:translate(-50%,-50%) rotate(34deg);border-color:rgba(238,237,231,.15)}
 .art-core{position:absolute;left:50%;top:50%;width:31%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 34% 30%,#c9c8c1 0,#77766f 17%,#292927 52%,#151515 74%);box-shadow:0 0 80px rgba(210,208,197,.13),inset -12px -15px 28px rgba(0,0,0,.6)}
